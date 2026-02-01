@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+pandas
+click
+apscheduler
+python-dotenv
+rich
